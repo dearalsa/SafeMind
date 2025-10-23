@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  input,
+  textarea,
+  select {
+    @apply border-0 border-b border-black bg-transparent text-gray-800 placeholder-gray-500 rounded-none shadow-none outline-none focus:outline-none focus:ring-0 focus:border-black active:border-black transition-none;
+  }
+
+  input:-webkit-autofill,
+  input:-webkit-autofill:hover, 
+  input:-webkit-autofill:focus,
+  textarea:-webkit-autofill, 
+  textarea:-webkit-autofill:hover, 
+  textarea:-webkit-autofill:focus, 
+  select:-webkit-autofill, 
+  select:-webkit-autofill:hover, 
+  select:-webkit-autofill:focus {
+    -webkit-box-shadow: 0 0 0px 1000px white inset !important;
+    box-shadow: 0 0 0px 1000px white inset !important;
+    -webkit-text-fill-color: black !important;
+    caret-color: black !important;
+  }
+
+  input::selection {
+    background: transparent;
+  }
+
+  input:-internal-autofill-selected {
+    background-color: transparent !important;
+    color: black !important;
+  }
+}
+
+@font-face {
+  font-family: "Aclonica";
+  src: url("../../public/fonts/Aclonica-Regular.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Fredoka";
+  src: url("../../public/fonts/Fredoka-Regular.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+html {
+    scroll-behavior: smooth;
+}
